@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scheduled Check-in Automation"
+  short_description: "Build and maintain timed sign-in automation"
+  default_prompt: "Use $scheduled-checkin-automation to build or repair a scheduled website or app check-in workflow."

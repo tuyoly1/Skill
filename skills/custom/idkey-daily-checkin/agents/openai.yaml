@@ -1,0 +1,4 @@
+interface:
+  display_name: "IDKey Daily Checkin"
+  short_description: "Set up and maintain IDKey auto check-in"
+  default_prompt: "Use $idkey-daily-checkin to set up or repair daily IDKey API check-in on Windows."
